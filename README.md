@@ -16,6 +16,12 @@
 
 <p align="center">Built for <strong>HackBU 2026</strong> · <a href="https://devpost.com/software/campuscents">Devpost</a></p>
 
+## 15-second demo
+
+See how a $12 purchase fits into a student budget in this tour of the team’s HackBU screenshots.
+
+https://github.com/user-attachments/assets/7af6c82d-3d9f-42da-9b96-67177443a0d2
+
 ## Project preview
 
 <p align="center">
