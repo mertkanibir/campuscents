@@ -16,6 +16,8 @@
 
 <p align="center">Built for <strong>HackBU 2026</strong> · <a href="https://devpost.com/software/campuscents">Devpost</a></p>
 
+<p align="center"><a href="docs/demo-15s.mp4"><strong>Preview the budget and purchase simulator (15 s, MP4)</strong></a><br><em>A short tour using the team’s HackBU screenshots.</em></p>
+
 ## Project preview
 
 <p align="center">
